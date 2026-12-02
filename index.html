@@ -1,0 +1,492 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>#30DayMapChallenge 2026 — aikautau</title>
+<meta name="description" content="30 maps for #30DayMapChallenge 2026 by aikautau: paper-cut maps, 3D renders, 2D cartography and web maps of Japan and beyond.">
+<meta property="og:title" content="#30DayMapChallenge 2026 — aikautau">
+<meta property="og:description" content="30 days, 30 maps: paper-cut maps, 3D maps, 2D maps and interactive web maps.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://aikautau.github.io/30daymapchallenge-2026/og.jpg">
+<link rel="canonical" href="https://aikautau.github.io/30daymapchallenge-2026/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@400;600&family=Noto+Sans+JP:wght@400&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #f8f6f1;
+    --paper: #fffdf8;
+    --ink: #2c2a26;
+    --muted: #766f65;
+    --line: #e0dbd1;
+    --accent: #4f6f9a;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #1b1a18;
+      --paper: #24221f;
+      --ink: #ece7dd;
+      --muted: #a39b8e;
+      --line: #3a3732;
+      --accent: #9db6dc;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #1b1a18;
+    --paper: #24221f;
+    --ink: #ece7dd;
+    --muted: #a39b8e;
+    --line: #3a3732;
+    --accent: #9db6dc;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: "Josefin Sans", "Noto Sans JP", -apple-system, sans-serif;
+    line-height: 1.5;
+  }
+  .wrap { max-width: 1240px; margin: 0 auto; padding: 0 16px; }
+  header { padding: 56px 0 28px; border-bottom: 1px solid var(--line); margin-bottom: 32px; }
+  h1 {
+    font-family: "Source Serif 4", Georgia, serif;
+    font-weight: 400;
+    font-size: clamp(2rem, 5vw, 3.2rem);
+    letter-spacing: -0.01em;
+    margin: 0 0 8px;
+  }
+  .lede { margin: 0; color: var(--muted); font-size: 1.05rem; max-width: 44em; }
+  .lede-jp { margin: 6px 0 0; color: var(--muted); font-family: "Noto Sans JP", sans-serif; font-size: 0.9rem; }
+  .links { margin: 16px 0 0; display: flex; flex-wrap: wrap; gap: 6px 18px; font-size: 0.95rem; }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .grid {
+    list-style: none; margin: 0; padding: 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 28px 20px;
+  }
+  .card { min-width: 0; }
+  .thumb {
+    display: block;
+    aspect-ratio: 1 / 1;
+    overflow: hidden;
+    background: var(--paper);
+    border: 1px solid var(--line);
+  }
+  .thumb img { display: block; width: 100%; height: 100%; object-fit: cover; transition: transform .3s ease; }
+  .thumb:hover img { transform: scale(1.03); }
+  .meta p { margin: 0; }
+  .top { margin-top: 10px !important; display: flex; gap: 8px; align-items: baseline; }
+  .day { font-weight: 600; font-variant-numeric: tabular-nums; }
+  .theme { color: var(--muted); font-size: 0.9rem; }
+  .en { font-family: "Source Serif 4", Georgia, serif; font-size: 1.02rem; line-height: 1.35; margin-top: 2px !important; }
+  .jp { font-family: "Noto Sans JP", sans-serif; font-size: 0.8rem; color: var(--muted); margin-top: 2px !important; }
+  .post { display: inline-block; margin-top: 4px; font-size: 0.85rem; }
+  footer { margin-top: 56px; padding: 28px 0 48px; border-top: 1px solid var(--line); color: var(--muted); font-size: 0.85rem; }
+  footer h2 { font-family: "Source Serif 4", Georgia, serif; font-weight: 400; font-size: 1.1rem; color: var(--ink); margin: 0 0 8px; }
+  footer ul { margin: 0 0 16px; padding-left: 1.1em; }
+  footer p { margin: 0 0 8px; }
+  dialog {
+    border: 0; padding: 0; background: transparent;
+    max-width: 96vw; max-height: 96vh;
+  }
+  dialog::backdrop { background: rgba(20, 19, 17, .88); }
+  dialog img { display: block; max-width: 96vw; max-height: 86vh; width: auto; height: auto; margin: 0 auto; }
+  .dlg-bar { display: flex; justify-content: space-between; align-items: center; gap: 12px; color: #ece7dd; padding: 10px 2px 0; font-size: .95rem; }
+  .dlg-bar a { color: #9db6dc; }
+  .dlg-bar button { background: none; border: 1px solid #6a655d; color: #ece7dd; border-radius: 4px; padding: 4px 10px; font: inherit; cursor: pointer; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1>#30DayMapChallenge 2026</h1>
+      <p class="lede">30 days, 30 maps by aikautau, a paper-cut map artist in Japan &mdash; hand-cut paper maps, 3D renders made with Blender, 2D maps made with QGIS and Python, and interactive web maps.</p>
+      <p class="lede-jp" lang="ja">切り絵の地図作家 aikautau の #30DayMapChallenge 2026。切り絵、Blenderの3D、平面の地図、ブラウザで動く地図まで、11月の30枚です。</p>
+      <p class="links">
+        <a href="https://x.com/aikautau" target="_blank" rel="noopener">X @aikautau</a>
+        <a href="https://aikautau.work" target="_blank" rel="noopener">aikautau.work</a>
+        <a href="https://30daymapchallenge.com/" target="_blank" rel="noopener">30daymapchallenge.com</a>
+      </p>
+    </header>
+    <main>
+      <ul class="grid">
+      <li class="card" id="day01">
+        <a class="thumb" href="images/day01.jpg" data-full="images/day01.jpg" data-w="1600" data-h="1600" data-day="1">
+          <img src="thumbs/day01.jpg" width="600" height="600" loading="lazy" alt="Day 1 Points: Aquariums of Japan">
+        </a>
+        <div class="meta">
+          <p class="top"><span class="day">01</span><span class="theme">Points</span></p>
+          <p class="en">Aquariums of Japan</p>
+          <p class="jp" lang="ja">日本の水族館の地図</p>
+          <a class="post" href="https://x.com/aikautau/status/2116650910768341229" target="_blank" rel="noopener">View on X ↗</a>
+        </div>
+      </li>
+      <li class="card" id="day02">
+        <a class="thumb" href="images/day02.jpg" data-full="images/day02.jpg" data-w="1600" data-h="1600" data-day="2">
+          <img src="thumbs/day02.jpg" width="600" height="600" loading="lazy" alt="Day 2 Lines: Port of Nagoya, paper-cut">
+        </a>
+        <div class="meta">
+          <p class="top"><span class="day">02</span><span class="theme">Lines</span></p>
+          <p class="en">Port of Nagoya, paper-cut</p>
+          <p class="jp" lang="ja">名古屋港の切り絵の地図</p>
+          <a class="post" href="https://x.com/aikautau/status/2116995540210880814" target="_blank" rel="noopener">View on X ↗</a>
+        </div>
+      </li>
+      <li class="card" id="day03">
+        <a class="thumb" href="images/day03.jpg" data-full="images/day03.jpg" data-w="1600" data-h="1600" data-day="3">
+          <img src="thumbs/day03.jpg" width="600" height="600" loading="lazy" alt="Day 3 Polygons: Iidabashi Station, paper-cut">
+        </a>
+        <div class="meta">
+          <p class="top"><span class="day">03</span><span class="theme">Polygons</span></p>
+          <p class="en">Iidabashi Station, paper-cut</p>
+          <p class="jp" lang="ja">飯田橋駅の切り絵の地図</p>
+          <a class="post" href="https://x.com/aikautau/status/2117351014923940014" target="_blank" rel="noopener">View on X ↗</a>
+        </div>
+      </li>
+      <li class="card" id="day04">
+        <a class="thumb" href="images/day04.jpg" data-full="images/day04.jpg" data-w="1600" data-h="1600" data-day="4">
+          <img src="thumbs/day04.jpg" width="600" height="600" loading="lazy" alt="Day 4 Clusters: Black-tailed gull sightings (GBIF)">
+        </a>
+        <div class="meta">
+          <p class="top"><span class="day">04</span><span class="theme">Clusters</span></p>
+          <p class="en">Black-tailed gull sightings (GBIF)</p>
+          <p class="jp" lang="ja">ウミネコの観察記録の地図</p>
+          <a class="post" href="https://x.com/aikautau/status/2117729366973284795" target="_blank" rel="noopener">View on X ↗</a>
+        </div>
+      </li>
+      <li class="card" id="day05">
+        <a class="thumb" href="images/day05.jpg" data-full="images/day05.jpg" data-w="1600" data-h="1600" data-day="5">
+          <img src="thumbs/day05.jpg" width="600" height="600" loading="lazy" alt="Day 5 Senses: Sight: What Matsumoto Castle can see">
+        </a>
+        <div class="meta">
+          <p class="top"><span class="day">05</span><span class="theme">Senses: Sight</span></p>
+          <p class="en">What Matsumoto Castle can see</p>
+          <p class="jp" lang="ja">松本城から見える範囲の地図</p>
+          <a class="post" href="https://x.com/aikautau/status/2118083968096772206" target="_blank" rel="noopener">View on X ↗</a>
+        </div>
+      </li>
+      <li class="card" id="day06">
+        <a class="thumb" href="images/day06.jpg" data-full="images/day06.jpg" data-w="1600" data-h="1600" data-day="6">
+          <img src="thumbs/day06.jpg" width="600" height="600" loading="lazy" alt="Day 6 Vintage: Hachinohe Port as an Edo-period kiriezu">
+        </a>
+        <div class="meta">
+          <p class="top"><span class="day">06</span><span class="theme">Vintage</span></p>
+          <p class="en">Hachinohe Port as an Edo-period kiriezu</p>
+          <p class="jp" lang="ja">八戸港を江戸切絵図風に</p>
+          <a class="post" href="https://x.com/aikautau/status/2118426109536780636" target="_blank" rel="noopener">View on X ↗</a>
+        </div>
+      </li>
+      <li class="card" id="day07">
+        <a class="thumb" href="images/day07.jpg" data-full="images/day07.jpg" data-w="1600" data-h="1600" data-day="7">
+          <img src="thumbs/day07.jpg" width="600" height="600" loading="lazy" alt="Day 7 10 minute map: Kyoto Station in 10 minutes (Mapsuke)">
+        </a>
+        <div class="meta">
+          <p class="top"><span class="day">07</span><span class="theme">10 minute map</span></p>
+          <p class="en">Kyoto Station in 10 minutes (Mapsuke)</p>
+          <p class="jp" lang="ja">京都駅（Mapsukeで10分）</p>
+          <a class="post" href="https://x.com/aikautau/status/2118818584751464558" target="_blank" rel="noopener">View on X ↗</a>
+        </div>
+      </li>
+      <li class="card" id="day08">
+        <a class="thumb" href="images/day08.jpg" data-full="images/day08.jpg" data-w="1600" data-h="1600" data-day="8">
+          <img src="thumbs/day08.jpg" width="600" height="600" loading="lazy" alt="Day 8 Utopia: Ikejiri-Ohashi, if its buried river were reopened">
+        </a>
+        <div class="meta">
+          <p class="top"><span class="day">08</span><span class="theme">Utopia</span></p>
+          <p class="en">Ikejiri-Ohashi, if its buried river were reopened</p>
+          <p class="jp" lang="ja">池尻大橋の暗渠が開いたら</p>
+          <a class="post" href="https://x.com/aikautau/status/2119180946750796067" target="_blank" rel="noopener">View on X ↗</a>
+        </div>
+      </li>
+      <li class="card" id="day09">
+        <a class="thumb" href="images/day09.jpg" data-full="images/day09.jpg" data-w="1600" data-h="1600" data-day="9">
+          <img src="thumbs/day09.jpg" width="600" height="600" loading="lazy" alt="Day 9 Urban-rural: Azumino: wasabi farms and rivers">
+        </a>
+        <div class="meta">
+          <p class="top"><span class="day">09</span><span class="theme">Urban-rural</span></p>
+          <p class="en">Azumino: wasabi farms and rivers</p>
+          <p class="jp" lang="ja">安曇野、わさび農場と川</p>
+          <a class="post" href="https://x.com/aikautau/status/2119526258908516366" target="_blank" rel="noopener">View on X ↗</a>
+        </div>
+      </li>
+      <li class="card" id="day10">
+        <a class="thumb" href="images/day10.jpg" data-full="images/day10.jpg" data-w="1254" data-h="1254" data-day="10">
+          <img src="thumbs/day10.jpg" width="600" height="600" loading="lazy" alt="Day 10 Prompting only: A map made with gpt-image">
+        </a>
+        <div class="meta">
+          <p class="top"><span class="day">10</span><span class="theme">Prompting only</span></p>
+          <p class="en">A map made with gpt-image</p>
+          <p class="jp" lang="ja">gpt-imageで作った地図</p>
+          <a class="post" href="https://x.com/aikautau/status/2119888808615588201" target="_blank" rel="noopener">View on X ↗</a>
+        </div>
+      </li>
+      <li class="card" id="day11">
+        <a class="thumb" href="images/day11.jpg" data-full="images/day11.jpg" data-w="1600" data-h="1600" data-day="11">
+          <img src="thumbs/day11.jpg" width="600" height="600" loading="lazy" alt="Day 11 Senses: Sound: Shibuya: places where music plays">
+        </a>
+        <div class="meta">
+          <p class="top"><span class="day">11</span><span class="theme">Senses: Sound</span></p>
+          <p class="en">Shibuya: places where music plays</p>
+          <p class="jp" lang="ja">渋谷、音が鳴る場所の地図</p>
+          <a class="post" href="https://x.com/aikautau/status/2120255873155219865" target="_blank" rel="noopener">View on X ↗</a>
+        </div>
+      </li>
+      <li class="card" id="day12">
+        <a class="thumb" href="images/day12.jpg" data-full="images/day12.jpg" data-w="1600" data-h="1600" data-day="12">
+          <img src="thumbs/day12.jpg" width="600" height="600" loading="lazy" alt="Day 12 Power: Kobe Station in 3D">
+        </a>
+        <div class="meta">
+          <p class="top"><span class="day">12</span><span class="theme">Power</span></p>
+          <p class="en">Kobe Station in 3D</p>
+          <p class="jp" lang="ja">神戸駅の3D地図</p>
+          <a class="post" href="https://x.com/aikautau/status/2120623616232767970" target="_blank" rel="noopener">View on X ↗</a>
+        </div>
+      </li>
+      <li class="card" id="day13">
+        <a class="thumb" href="images/day13.jpg" data-full="images/day13.jpg" data-w="1600" data-h="1600" data-day="13">
+          <img src="thumbs/day13.jpg" width="600" height="600" loading="lazy" alt="Day 13 Interactions: A map for finding my paper-cut maps">
+        </a>
+        <div class="meta">
+          <p class="top"><span class="day">13</span><span class="theme">Interactions</span></p>
+          <p class="en">A map for finding my paper-cut maps</p>
+          <p class="jp" lang="ja">切り絵の地図を、探す地図</p>
+          <a class="post" href="https://x.com/aikautau/status/2120966845360701921" target="_blank" rel="noopener">View on X ↗</a>
+        </div>
+      </li>
+      <li class="card" id="day14">
+        <a class="thumb" href="images/day14.jpg" data-full="images/day14.jpg" data-w="1080" data-h="1080" data-day="14">
+          <img src="thumbs/day14.jpg" width="600" height="600" loading="lazy" alt="Day 14 Borgesian map: Shibuya in roofed wireframe">
+        </a>
+        <div class="meta">
+          <p class="top"><span class="day">14</span><span class="theme">Borgesian map</span></p>
+          <p class="en">Shibuya in roofed wireframe</p>
+          <p class="jp" lang="ja">渋谷の屋根付きワイヤー</p>
+          <a class="post" href="https://x.com/aikautau/status/2121346667513630852" target="_blank" rel="noopener">View on X ↗</a>
+        </div>
+      </li>
+      <li class="card" id="day15">
+        <a class="thumb" href="images/day15.jpg" data-full="images/day15.jpg" data-w="1600" data-h="1600" data-day="15">
+          <img src="thumbs/day15.jpg" width="600" height="600" loading="lazy" alt="Day 15 Inside out: Japan seen from the center of the Earth">
+        </a>
+        <div class="meta">
+          <p class="top"><span class="day">15</span><span class="theme">Inside out</span></p>
+          <p class="en">Japan seen from the center of the Earth</p>
+          <p class="jp" lang="ja">地球の中心から見上げた日本</p>
+          <a class="post" href="https://x.com/aikautau/status/2121696590222205205" target="_blank" rel="noopener">View on X ↗</a>
+        </div>
+      </li>
+      <li class="card" id="day16">
+        <a class="thumb" href="images/day16.jpg" data-full="images/day16.jpg" data-w="881" data-h="546" data-day="16">
+          <img src="thumbs/day16.jpg" width="600" height="600" loading="lazy" alt="Day 16 Collaborative map: Mapmaking with my daughter">
+        </a>
+        <div class="meta">
+          <p class="top"><span class="day">16</span><span class="theme">Collaborative map</span></p>
+          <p class="en">Mapmaking with my daughter</p>
+          <p class="jp" lang="ja">娘との地図づくり</p>
+          <a class="post" href="https://x.com/aikautau/status/2122070081228476456" target="_blank" rel="noopener">View on X ↗</a>
+        </div>
+      </li>
+      <li class="card" id="day17">
+        <a class="thumb" href="images/day17.jpg" data-full="images/day17.jpg" data-w="1600" data-h="1600" data-day="17">
+          <img src="thumbs/day17.jpg" width="600" height="600" loading="lazy" alt="Day 17 Light &amp; dark: Kichijoji, a wall-light 3D map">
+        </a>
+        <div class="meta">
+          <p class="top"><span class="day">17</span><span class="theme">Light &amp; dark</span></p>
+          <p class="en">Kichijoji, a wall-light 3D map</p>
+          <p class="jp" lang="ja">吉祥寺の壁かけ3D地図</p>
+          <a class="post" href="https://x.com/aikautau/status/2122437402035958233" target="_blank" rel="noopener">View on X ↗</a>
+        </div>
+      </li>
+      <li class="card" id="day18">
+        <a class="thumb" href="images/day18.jpg" data-full="images/day18.jpg" data-w="1200" data-h="1200" data-day="18">
+          <img src="thumbs/day18.jpg" width="600" height="600" loading="lazy" alt="Day 18 NULL: Lake Suwa, paper-cut">
+        </a>
+        <div class="meta">
+          <p class="top"><span class="day">18</span><span class="theme">NULL</span></p>
+          <p class="en">Lake Suwa, paper-cut</p>
+          <p class="jp" lang="ja">諏訪湖の切り絵の地図</p>
+          <a class="post" href="https://x.com/aikautau/status/2122799946403598415" target="_blank" rel="noopener">View on X ↗</a>
+        </div>
+      </li>
+      <li class="card" id="day19">
+        <a class="thumb" href="images/day19.jpg" data-full="images/day19.jpg" data-w="1600" data-h="1600" data-day="19">
+          <img src="thumbs/day19.jpg" width="600" height="600" loading="lazy" alt="Day 19 Senses: Smell: Takko, Aomori: the garlic town">
+        </a>
+        <div class="meta">
+          <p class="top"><span class="day">19</span><span class="theme">Senses: Smell</span></p>
+          <p class="en">Takko, Aomori: the garlic town</p>
+          <p class="jp" lang="ja">にんにくの町・青森田子町</p>
+          <a class="post" href="https://x.com/aikautau/status/2123157512656699584" target="_blank" rel="noopener">View on X ↗</a>
+        </div>
+      </li>
+      <li class="card" id="day20">
+        <a class="thumb" href="images/day20.jpg" data-full="images/day20.jpg" data-w="1600" data-h="1600" data-day="20">
+          <img src="thumbs/day20.jpg" width="600" height="600" loading="lazy" alt="Day 20 Hexagons: Hexbins of places I have paper-cut">
+        </a>
+        <div class="meta">
+          <p class="top"><span class="day">20</span><span class="theme">Hexagons</span></p>
+          <p class="en">Hexbins of places I have paper-cut</p>
+          <p class="jp" lang="ja">切り絵にした場所の六角形集計</p>
+          <a class="post" href="https://x.com/aikautau/status/2123522769883414684" target="_blank" rel="noopener">View on X ↗</a>
+        </div>
+      </li>
+      <li class="card" id="day21">
+        <a class="thumb" href="images/day21.jpg" data-full="images/day21.jpg" data-w="1080" data-h="1080" data-day="21">
+          <img src="thumbs/day21.jpg" width="600" height="600" loading="lazy" alt="Day 21 OpenStreetMap: Kobe Sannomiya Station, paper-cut">
+        </a>
+        <div class="meta">
+          <p class="top"><span class="day">21</span><span class="theme">OpenStreetMap</span></p>
+          <p class="en">Kobe Sannomiya Station, paper-cut</p>
+          <p class="jp" lang="ja">神戸三宮駅の切り絵の地図</p>
+          <a class="post" href="https://x.com/aikautau/status/2123898873483841604" target="_blank" rel="noopener">View on X ↗</a>
+        </div>
+      </li>
+      <li class="card" id="day22">
+        <a class="thumb" href="images/day22.jpg" data-full="images/day22.jpg" data-w="1600" data-h="1600" data-day="22">
+          <img src="thumbs/day22.jpg" width="600" height="600" loading="lazy" alt="Day 22 Projections: Globe gores">
+        </a>
+        <div class="meta">
+          <p class="top"><span class="day">22</span><span class="theme">Projections</span></p>
+          <p class="en">Globe gores</p>
+          <p class="jp" lang="ja">地球の舟形図</p>
+          <a class="post" href="https://x.com/aikautau/status/2124247912767197551" target="_blank" rel="noopener">View on X ↗</a>
+        </div>
+      </li>
+      <li class="card" id="day23">
+        <a class="thumb" href="images/day23.jpg" data-full="images/day23.jpg" data-w="1600" data-h="1600" data-day="23">
+          <img src="thumbs/day23.jpg" width="600" height="600" loading="lazy" alt="Day 23 Senses: Taste: Ramen shops of Hachinohe">
+        </a>
+        <div class="meta">
+          <p class="top"><span class="day">23</span><span class="theme">Senses: Taste</span></p>
+          <p class="en">Ramen shops of Hachinohe</p>
+          <p class="jp" lang="ja">八戸のラーメン屋さんの地図</p>
+          <a class="post" href="https://x.com/aikautau/status/2124614203978002524" target="_blank" rel="noopener">View on X ↗</a>
+        </div>
+      </li>
+      <li class="card" id="day24">
+        <a class="thumb" href="images/day24.jpg" data-full="images/day24.jpg" data-w="1600" data-h="1600" data-day="24">
+          <img src="thumbs/day24.jpg" width="600" height="600" loading="lazy" alt="Day 24 Network: A globe of roads, railways and rivers">
+        </a>
+        <div class="meta">
+          <p class="top"><span class="day">24</span><span class="theme">Network</span></p>
+          <p class="en">A globe of roads, railways and rivers</p>
+          <p class="jp" lang="ja">道と線路と川の地球</p>
+          <a class="post" href="https://x.com/aikautau/status/2124972398999126168" target="_blank" rel="noopener">View on X ↗</a>
+        </div>
+      </li>
+      <li class="card" id="day25">
+        <a class="thumb" href="images/day25.jpg" data-full="images/day25.jpg" data-w="720" data-h="720" data-day="25">
+          <img src="thumbs/day25.jpg" width="600" height="600" loading="lazy" alt="Day 25 Is this a map?: Inami, Hyogo, paper-cut">
+        </a>
+        <div class="meta">
+          <p class="top"><span class="day">25</span><span class="theme">Is this a map?</span></p>
+          <p class="en">Inami, Hyogo, paper-cut</p>
+          <p class="jp" lang="ja">兵庫・稲美の切り絵の地図</p>
+          <a class="post" href="https://x.com/aikautau/status/2125327952099635486" target="_blank" rel="noopener">View on X ↗</a>
+        </div>
+      </li>
+      <li class="card" id="day26">
+        <a class="thumb" href="images/day26.jpg" data-full="images/day26.jpg" data-w="1200" data-h="1200" data-day="26">
+          <img src="thumbs/day26.jpg" width="600" height="600" loading="lazy" alt="Day 26 Water: Shimanami Kaido">
+        </a>
+        <div class="meta">
+          <p class="top"><span class="day">26</span><span class="theme">Water</span></p>
+          <p class="en">Shimanami Kaido</p>
+          <p class="jp" lang="ja">しまなみ海道の地図</p>
+          <a class="post" href="https://x.com/aikautau/status/2125698293112176977" target="_blank" rel="noopener">View on X ↗</a>
+        </div>
+      </li>
+      <li class="card" id="day27">
+        <a class="thumb" href="images/day27.jpg" data-full="images/day27.jpg" data-w="720" data-h="720" data-day="27">
+          <img src="thumbs/day27.jpg" width="600" height="600" loading="lazy" alt="Day 27 New tool: Walking Kobe (Navara)">
+        </a>
+        <div class="meta">
+          <p class="top"><span class="day">27</span><span class="theme">New tool</span></p>
+          <p class="en">Walking Kobe (Navara)</p>
+          <p class="jp" lang="ja">神戸を歩く地図（Navara）</p>
+          <a class="post" href="https://x.com/aikautau/status/2126043526245023869" target="_blank" rel="noopener">View on X ↗</a>
+        </div>
+      </li>
+      <li class="card" id="day28">
+        <a class="thumb" href="images/day28.jpg" data-full="images/day28.jpg" data-w="1600" data-h="1600" data-day="28">
+          <img src="thumbs/day28.jpg" width="600" height="600" loading="lazy" alt="Day 28 Senses: Feeling: Paris-Charles de Gaulle Airport">
+        </a>
+        <div class="meta">
+          <p class="top"><span class="day">28</span><span class="theme">Senses: Feeling</span></p>
+          <p class="en">Paris-Charles de Gaulle Airport</p>
+          <p class="jp" lang="ja">Paris-Charles de Gaulle Airport</p>
+          <a class="post" href="https://x.com/aikautau/status/2126413110840091115" target="_blank" rel="noopener">View on X ↗</a>
+        </div>
+      </li>
+      <li class="card" id="day29">
+        <a class="thumb" href="images/day29.jpg" data-full="images/day29.jpg" data-w="1600" data-h="1600" data-day="29">
+          <img src="thumbs/day29.jpg" width="600" height="600" loading="lazy" alt="Day 29 Raster: Sakurajima">
+        </a>
+        <div class="meta">
+          <p class="top"><span class="day">29</span><span class="theme">Raster</span></p>
+          <p class="en">Sakurajima</p>
+          <p class="jp" lang="ja">桜島の地図</p>
+          <a class="post" href="https://x.com/aikautau/status/2126783169387274474" target="_blank" rel="noopener">View on X ↗</a>
+        </div>
+      </li>
+      <li class="card" id="day30">
+        <a class="thumb" href="images/day30.jpg" data-full="images/day30.jpg" data-w="675" data-h="1200" data-day="30">
+          <img src="thumbs/day30.jpg" width="600" height="600" loading="lazy" alt="Day 30 Pen &amp; paper: Hiroshima, paper-cut">
+        </a>
+        <div class="meta">
+          <p class="top"><span class="day">30</span><span class="theme">Pen &amp; paper</span></p>
+          <p class="en">Hiroshima, paper-cut</p>
+          <p class="jp" lang="ja">広島の切り絵の地図</p>
+          <a class="post" href="https://x.com/aikautau/status/2127150483311869960" target="_blank" rel="noopener">View on X ↗</a>
+        </div>
+      </li>
+      </ul>
+    </main>
+    <footer>
+      <h2>Data sources</h2>
+      <ul>
+        <li><a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap contributors</a></li><li><a href="https://maps.gsi.go.jp/development/ichiran.html" target="_blank" rel="noopener">地理院タイル（標高タイル・空中写真）を加工して作成 / GSI Tiles</a></li><li><a href="https://www.mlit.go.jp/plateau/site-policy/" target="_blank" rel="noopener">3D都市モデル Project PLATEAU（国土交通省）を加工して作成</a></li><li><a href="https://nlftp.mlit.go.jp/ksj/" target="_blank" rel="noopener">国土数値情報（土地利用細分メッシュ 2021）（国土交通省）を加工して作成</a></li><li><a href="https://doi.org/10.15468/dl.bgzvvu" target="_blank" rel="noopener">GBIF.org occurrence download</a></li><li><a href="https://www.naturalearthdata.com/" target="_blank" rel="noopener">Made with Natural Earth</a></li><li><a href="https://www.maptiler.com/copyright/" target="_blank" rel="noopener">© MapTiler</a></li><li>OpenPOI API</li>
+      </ul>
+      <p>Each map's data, method and use of AI are described in its X post. This page was generated with a Python script written with the help of AI.</p>
+      <p>&copy; 2026 aikautau. All maps are the artist's own work.</p>
+    </footer>
+  </div>
+  <dialog id="viewer" aria-label="Map viewer">
+    <img id="viewer-img" alt="">
+    <div class="dlg-bar">
+      <span id="viewer-cap"></span>
+      <span><a id="viewer-x" href="#" target="_blank" rel="noopener">View on X ↗</a> &nbsp; <button type="button" id="viewer-close">Close</button></span>
+    </div>
+  </dialog>
+  <script>
+    (() => {
+      const dlg = document.getElementById('viewer');
+      if (!dlg || typeof dlg.showModal !== 'function') return;
+      const img = document.getElementById('viewer-img');
+      const cap = document.getElementById('viewer-cap');
+      const xl = document.getElementById('viewer-x');
+      document.querySelectorAll('a.thumb').forEach((a) => {
+        a.addEventListener('click', (e) => {
+          e.preventDefault();
+          const card = a.closest('.card');
+          img.src = a.dataset.full;
+          img.width = +a.dataset.w; img.height = +a.dataset.h;
+          img.alt = a.querySelector('img').alt;
+          cap.textContent = 'Day ' + a.dataset.day + ' · ' + card.querySelector('.theme').textContent + ' — ' + card.querySelector('.en').textContent;
+          xl.href = card.querySelector('.post').href;
+          dlg.showModal();
+        });
+      });
+      document.getElementById('viewer-close').addEventListener('click', () => dlg.close());
+      dlg.addEventListener('click', (e) => { if (e.target === dlg) dlg.close(); });
+      dlg.addEventListener('close', () => { img.removeAttribute('src'); });
+    })();
+  </script>
+</body>
+</html>
