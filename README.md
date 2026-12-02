@@ -4,4 +4,4 @@
 
 Paper-cut maps, 3D renders, 2D maps and interactive web maps by [aikautau](https://aikautau.work) ([X @aikautau](https://x.com/aikautau)).
 
-The images are © 2026 aikautau. Data sources are listed on the page.
+Images © aikautau. Data sources and use of AI are noted on the page.
